@@ -123,16 +123,6 @@ interpretation of each signal pattern, not something stored in the file.
 3. Restore or rewrite the assembler so programs can be written as text.
 4. Add a screenshot of each sub-circuit to this README.
 
-## Team
-
-A group project. Contributions as recorded in the commit history:
-
-- **Fatima Sad Sudipta** ([@fssudipta](https://github.com/fssudipta)) — register file,
-  ALU and data memory
-- **Fahim Ahmed** — circuit file update (Feb 2026)
-- **chikara9099** — control unit fixes and the instruction-fetch circuit
-- **Lebu-2k** — assembler (later removed)
-
 ## Built with
 
 Logisim 2.7.1 — Wiring, Gates, Plexers, Arithmetic, Memory and I/O libraries.
